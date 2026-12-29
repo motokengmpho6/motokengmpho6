@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mpho Motokeng 👋
 
-<!--
-**motokengmpho6/motokengmpho6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Extended BSc Physics & Mathematics student at North-West University (NWU), Mahikeng
+📊 Aspiring Data Scientist & Cybersecurity Analyst
+🐍 Learning Python, Data Analysis & Problem Solving
 
-Here are some ideas to get you started:
+## 🔭 Currently
+- Building my foundation in Physics, Mathematics & Programming
+- Learning Python for data analysis
+- Exploring cybersecurity fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Tools
+- Python (learning)
+- Mathematics & Physics
+- Data Analysis
+- Git & GitHub
+
+## 🌱 Goals for 2026
+- Build data projects with real datasets
+- Complete Python & cybersecurity courses
+- Connect with NWU students in tech
+
+## 📫 Connect with me
+- LinkedIn: Mpho Motokeng
+- Location: Mahikeng, North West, South Africa
+
+> Open to internships, learnerships & collaboration in Data / Cybersecurity
