@@ -24,4 +24,4 @@
 - LinkedIn: Mpho Motokeng
 - Location: Mahikeng, North West, South Africa
 
-> Open to internships, learnerships & collaboration in Data / Cybersecurity
+> Open to internships, learnerships & collaboration in Data / Cybersecurity’s 
